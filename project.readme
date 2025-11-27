@@ -1,0 +1,109 @@
+1. Title & Objective
+Chosen Technology:PHP (Hypertext Preprocessor)
+Why I Chose It:
+PHP is simple and beginner-friendly.
+It is excellent for server-side development and generating dynamic pages.
+Open source
+Easy to learn
+Works on all platforms (Windows, Linux, macOS)
+Supported by almost all web servers
+End Goal:to create a simple runnable PHP project that prints -welcome to PHP.
+
+
+
+2. Overview of the Chosen Technology.
+What is PHP? is a server-side scripting language used to build dynamic websites, APIs, and backend systems. It runs on a web server like Apache and executes code before sending the final HTML to the browser.
+Where is PHP Used:
+* Website backends
+* Content management systems (CMS) like WordPress,joomla,drupal.
+* E-commerce platforms like WooCommerce, Magento,open cart,
+* User authentication systems
+* Small to large-scale web applications
+* social media platform 
+* command line scripting.
+Why I Chose PHP:
+* Beginner friendly
+* Easy setup using XAMPP
+* Excellent for learning backend logic
+* Widely used in real-world applications
+real world example is the wordress.
+
+
+3. System Requirements
+Operating System:Windows / Linux / macOS.
+Internet connection
+Web browser (Chrome, Edge, Firefox)
+XAMPP server (Apache + PHP)
+Code editor (VS Code / Notepad++)
+
+
+4.setup & Installation Instructions.
+Step 1: Install XAMPP
+Download and install from the official Apache Friends website.Open XAMPP Control Panel → Start Apache.
+Step 2: Create Project Folder .Navigate to:C:\xampp\htdocs\ Create:php-project
+Step 3: Create index.php
+Step 4: Run Your Project.Open browser:http://localhost/php-project/
+
+5. Minimal Working Example (Welcome to php+ Form)
+index.php
+php
+<?php
+
+echo "<h1>Welcome to PHP!</h1>";
+if (isset($_POST['name'])) {
+    $name = htmlspecialchars($_POST['name']);
+    echo "<p>Welcome, $name!</p>";
+}
+?>
+<form method="POST">
+    <label>Enter your name:</label>
+    <input type="text" name="name" required>
+    <button type="submit">Submit</button>
+</form>
+
+Expected Output.
+* Shows welcome to php
+* Displays a form
+* On submit → prints “Welcome, (name)!”
+
+---
+
+6. AI Prompts Used & Learning Reflections.
+Prompt 1:“Give me a simple step-by-step guide to set up PHP using XAMPP.”
+AI Response Helpfulness:
+* Explained installation clearly
+* Helped me avoid setup mistakes
+* Clarified how localhost works
+Reflection:AI made setup fast and saved me searching through multiple tutorials.
+
+Prompt 2:Provide a minimal PHP example that includes form input.
+AI Response Helpfulness:
+* Provided fully working code
+* Explained how POST works
+* No errors on first run
+Reflection:This helped me understand server-side data handling.
+Prompt 3:Explain common PHP setup errors and how to fix them.
+AI Response Helpfulness:
+* Helped troubleshoot faster
+* Showed me how to enable error reporting
+* Saved time debugging blank pages
+Reflection:AI was critical for debugging and speeding up the development.
+
+7. Common Errors & How to Resolve Them
+
+| Error                       | Cause                         | Fix                              |
+| --------------------------- | ----------------------------- | -------------------------------- |
+| PHP code showing in browser | Apache not running            | Start Apache in XAMPP            |
+| 404 Page Not Found.          | Wrong folder location         | Ensure file is inside *htdocs*   |
+| Blank page                  | Errors hidden by PHP settings | Enable display_errors in php.ini |
+| Undefined index warning   | Missing form input            | Check isset POST`     |
+| Access forbidden            | Incorrect folder permissions  | Run XAMPP as admin               |
+
+
+8. Reference Resources
+PHP Official Docs: https://www.php.net
+W3Schools PHP: https://www.w3schools.com/php/
+XAMPP Docs: https://www.apachefriends.org
+YouTube: Programming with PHP Beginners Tutorial
+AI Tool: ai.moringaschool.com
+
